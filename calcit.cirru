@@ -3,14 +3,12 @@
   :about "|Machine-generated snapshot. Do not edit directly — changes will be overwritten. Use `calcit query` to inspect and `calcit edit`/`calcit tree` to modify. Run `calcit docs agents --contract` before mutations; use `--full` for first orientation or changed contract digest. Manual edits must follow format and schema conventions, then run `calcit edit format`."
   :package |app
   :entries $ {} $ :default
-    {} (:description |) (:init-fn 'app.main/main!) (:mode :native) (:reload-fn 'app.main/reload!) (:target :native)
-      :feature-policy $ {}
+    {} (:init-fn 'app.main/main!) (:reload-fn 'app.main/reload!) (:target :native)
       :modules $ []
-      :type-slots $ {}
   :files $ {} $ 'app.main
     %{} 'FileEntry
       :defs $ {}
-        '*words $ %{} 'CodeEntry (:doc |)
+        '*words $ %{} 'CodeEntry
           :code $ quote $ defref *words
             ->
               let
@@ -21,17 +19,14 @@
                   (:err message)
                     raise $ str-spaced "|Could not read dictionary" path message
               , trim split-lines
-          :examples $ []
           :schema $ quote $ Ref (List String)
-        'main! $ %{} 'CodeEntry (:doc |)
+        'main! $ %{} 'CodeEntry
           :code $ quote $ defn main! () (println |Started.) (run-task!)
-          :examples $ []
           :schema $ quote $ Fn (-> Unit) (:features :io :state)
-        'reload! $ %{} 'CodeEntry (:doc |)
+        'reload! $ %{} 'CodeEntry
           :code $ quote $ defn reload! () (println |Reloaded.) (run-task!)
-          :examples $ []
           :schema $ quote $ Fn (-> Unit) (:features :io :state)
-        'run-task! $ %{} 'CodeEntry (:doc |)
+        'run-task! $ %{} 'CodeEntry
           :code $ quote $ defn run-task! ()
             -> @*words
               filter $ fn (word)
@@ -45,7 +40,6 @@
                   , false
               join-string &newline
               println
-          :examples $ []
           :schema $ quote $ Fn (-> Unit) (:features :io :state)
-      :ns $ %{} 'NsEntry (:doc |)
-        :code $ quote $ ns app.main
+      :ns $ %{} 'NsEntry $ :code
+        quote $ ns app.main

@@ -10,6 +10,6 @@
   "author": "jiyinyiyong <jiyinyiyong@gmail.com>",
   "license": "MIT",
   "dependencies": {
-    "@calcit/procs": "0.62.0-rc.1"
+    "@calcit/procs": "0.79.0"
   }
 }

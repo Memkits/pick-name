@@ -6,6 +6,8 @@ Pick Name
 
 Based on https://github.com/dwyl/english-words
 
+源码在线浏览：<a href="https://repo.calcit-lang.org/calcit-viewer/?repo=Memkits/pick-name" target="_blank" rel="noopener noreferrer">Calcit Viewer</a>
+
 ### 使用者影响
 
 源码使用预发布 Calcit 与 `@calcit/procs` **0.62.0-rc.1**。请重新安装配对工具链，再按原路径运行词典筛选。
