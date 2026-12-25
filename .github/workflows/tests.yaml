@@ -32,11 +32,11 @@ jobs:
         yarn --version
 
     - name: Set up Calcit and Caps
-      uses: calcit-lang/setup-calcit@v1.5.2
+      uses: calcit-lang/setup-calcit@v1.5.4
       with:
         tools: calcit,caps
         deps-file: deps.cirru
-        caps-version: "0.1.2"
+        caps-version: "0.2.1"
 
     - name: Resolve and verify toolchain
       run: |
